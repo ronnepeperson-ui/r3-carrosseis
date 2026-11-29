@@ -1,0 +1,31 @@
+{
+ "id": "2026-11-29-imprimir-pdf",
+ "hook": {"title": "Precisa de um PDF?", "sub": "O Windows cria pra você."},
+ "reassure": {"title": "Não precisa instalar nada.", "sub": "Já vem no Windows."},
+ "window": {"title": "Imprimir", "nav": ["Imprimir"]},
+ "keys": {"keys": ["Ctrl","P"], "title": "Abra a tela de imprimir", "sub": "Aperte Ctrl e a letra P"},
+ "pages": [
+  {"title": "Imprimir", "nav": 0, "rows": [
+   {"name": "Impressora", "desc": "Impressora do Escritório", "chev": true},
+   {"name": "Cópias", "desc": "1"}]},
+  {"title": "Impressora", "nav": 0, "rows": [
+   {"name": "Impressora do Escritório", "desc": "Pronta"},
+   {"name": "Microsoft Print to PDF", "desc": "Cria um arquivo PDF"}]},
+  {"title": "Microsoft Print to PDF", "nav": 0,
+   "final": {"button": "Imprimir", "busy": "Imprimindo…", "total": "Impressora: Microsoft Print to PDF", "done": "Escolha a pasta e Salvar"},
+   "rows": [
+   {"name": "Impressora", "desc": "Microsoft Print to PDF"},
+   {"name": "Cópias", "desc": "1"}]}
+ ],
+ "steps": [
+  {"title": "Clique em Impressora", "sub": "Escolha Microsoft Print to PDF", "click": [{"row": 0}, {"row": 1}]},
+  {"title": "Clique em Imprimir", "sub": "Escolha a pasta e clique em Salvar", "click": {"button": true}, "final": true, "sub2": "Seu PDF fica pronto!"}
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Seu PC cria PDF",
+  "l2": "e você nem sabe.",
+  "sub": "Ferramenta nativa e gratuita do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
