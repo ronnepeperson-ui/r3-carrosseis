@@ -1,0 +1,17 @@
+{
+ "id": "2026-11-30-alt-tab",
+ "hook": {"title": "Muita janela aberta?", "sub": "Troque de programa num toque."},
+ "reassure": {"title": "Nada fecha, nada se perde.", "sub": "Só muda a janela da frente."},
+ "window": {"title": "Alt + Tab", "nav": ["Janelas abertas"]},
+ "keys": {"keys": ["Alt", "Tab"], "title": "Aperte Alt e Tab", "sub": "Segure o Alt e toque no Tab"},
+ "pages": [
+  {"title": "Janelas abertas", "nav": 0, "rows": [{"name": "Navegador"}, {"name": "Documento"}, {"name": "Planilha"}]},
+  {"title": "Documento", "nav": 0, "rows": [{"name": "Você está no Documento"}, {"name": "Voltar para o Navegador"}]},
+  {"title": "Navegador", "nav": 0, "rows": [{"name": "Você voltou ao Navegador"}]}
+ ],
+ "steps": [
+  {"title": "Escolha a janela", "sub": "Solte as teclas ou clique nela", "click": {"row": 1}},
+  {"title": "Quer voltar? Alt + Tab", "sub": "Ele volta para a janela anterior", "click": {"row": 1}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Troque de janela", "l2": "sem o mouse.", "sub": "Atalho grátis do próprio Windows.", "cta": "Veja como no próximo story"}
+}
