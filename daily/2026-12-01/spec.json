@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-01-conexao-limitada",
+ "chip": "EXEMPLO · nomes variam por PC",
+ "hook": {
+  "title": "Internet acabando rápido?",
+  "sub": "Economize dados em 4 cliques.",
+  "toast": {
+   "title": "Uso de dados",
+   "body": "Seu pacote de internet está acabando."
+  }
+ },
+ "reassure": {
+  "title": "Nada é instalado.",
+  "sub": "É só uma chave nas Configurações."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Rede e Internet",
+   "nav": 2,
+   "rows": [
+    {
+     "name": "Wi-Fi",
+     "desc": "Conectar, redes conhecidas",
+     "chev": true
+    },
+    {
+     "name": "Ethernet",
+     "desc": "Cabo de rede",
+     "chev": true
+    },
+    {
+     "name": "VPN",
+     "desc": "Conexões seguras",
+     "chev": true
+    },
+    {
+     "name": "Uso de dados",
+     "desc": "Limites e consumo",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Rede e Internet > Wi-Fi",
+   "nav": 2,
+   "rows": [
+    {
+     "name": "Sua rede Wi-Fi",
+     "desc": "Conectado, protegida",
+     "chev": true
+    },
+    {
+     "name": "Mostrar redes disponíveis",
+     "chev": true
+    },
+    {
+     "name": "Gerenciar redes conhecidas",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Sua rede Wi-Fi",
+   "nav": 2,
+   "subtitle": "Clique para ligar a chave.",
+   "rows": [
+    {
+     "name": "Conexão limitada",
+     "desc": "Desativada",
+     "chev": true
+    },
+    {
+     "name": "Tipo de perfil de rede",
+     "desc": "Rede privada"
+    }
+   ]
+  },
+  {
+   "title": "Conexão limitada",
+   "nav": 2,
+   "subtitle": "Pronto! O Windows vai gastar menos dados.",
+   "rows": [
+    {
+     "name": "Conexão limitada",
+     "desc": "Ativada"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Rede e Internet",
+   "sub": "Depois em Wi-Fi",
+   "click": [
+    {
+     "nav": 2
+    },
+    {
+     "row": 0
+    }
+   ]
+  },
+  {
+   "title": "Abra a sua rede Wi-Fi",
+   "sub": "A que está conectada",
+   "click": {
+    "row": 0
+   }
+  },
+  {
+   "title": "Ligue Conexão limitada",
+   "sub": "É só um clique na chave",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Sua internet some",
+  "l2": "sem você ver?",
+  "sub": "Ferramenta grátis e nativa do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
