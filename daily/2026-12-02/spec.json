@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-02-modo-aviao",
+ "chip": "EXEMPLO · valores variam por PC",
+ "hook": {
+  "title": "Bateria acabando rápido?",
+  "sub": "Corte o sinal em 4 cliques.",
+  "toast": {
+   "title": "Bateria fraca",
+   "body": "Restam 15% de bateria."
+  }
+ },
+ "reassure": {
+  "title": "Dá pra desligar de novo.",
+  "sub": "É só clicar na chave outra vez."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Rede e Internet",
+   "nav": 2,
+   "rows": [
+    {
+     "name": "Wi-Fi",
+     "desc": "Conectar, redes conhecidas",
+     "chev": true
+    },
+    {
+     "name": "Ethernet",
+     "desc": "Cabo de rede",
+     "chev": true
+    },
+    {
+     "name": "VPN",
+     "desc": "Conexões seguras",
+     "chev": true
+    },
+    {
+     "name": "Modo avião",
+     "desc": "Interromper comunicações sem fio",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Rede e Internet > Modo avião",
+   "nav": 2,
+   "subtitle": "Clique para ligar a chave.",
+   "rows": [
+    {
+     "name": "Modo avião",
+     "desc": "Desativado"
+    }
+   ]
+  },
+  {
+   "title": "Modo avião",
+   "nav": 2,
+   "subtitle": "Pronto! Wi-Fi e Bluetooth desligados.",
+   "rows": [
+    {
+     "name": "Modo avião",
+     "desc": "Ativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Rede e Internet",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 2
+   }
+  },
+  {
+   "title": "Abra o Modo avião",
+   "sub": "É a última opção da lista",
+   "click": {
+    "row": 3
+   }
+  },
+  {
+   "title": "Ligue a chave",
+   "sub": "Um clique e o sinal some",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Um clique desliga",
+  "l2": "o sinal do seu PC.",
+  "sub": "Ferramenta grátis e nativa do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
