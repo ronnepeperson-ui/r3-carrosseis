@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-03-barra-de-rolagem",
+ "hook": {
+  "title": "Barra de rolagem some?",
+  "sub": "Deixe ela sempre à vista em 3 cliques."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Só muda a aparência das janelas."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade",
+   "nav": 7,
+   "rows": [
+    {
+     "name": "Tamanho do texto",
+     "chev": true
+    },
+    {
+     "name": "Efeitos visuais",
+     "desc": "Barras de rolagem, transparência, animação",
+     "chev": true
+    },
+    {
+     "name": "Ponteiro do mouse e toque",
+     "chev": true
+    },
+    {
+     "name": "Cursor de texto",
+     "chev": true
+    },
+    {
+     "name": "Lupa",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Clique para ligar a primeira chave.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem",
+     "desc": "Desativado"
+    },
+    {
+     "name": "Efeitos de transparência",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Efeitos de animação",
+     "desc": "Ativado"
+    }
+   ]
+  },
+  {
+   "title": "Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Pronto! A barra fica sempre à vista.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Efeitos de transparência",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Efeitos de animação",
+     "desc": "Ativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Acessibilidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 7
+   }
+  },
+  {
+   "title": "Abra Efeitos visuais",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 1
+   }
+  },
+  {
+   "title": "Ligue a primeira chave",
+   "sub": "Sempre mostrar barras de rolagem",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "A barra de rolagem",
+  "l2": "vive sumindo?",
+  "sub": "Ajuste grátis e nativo do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
