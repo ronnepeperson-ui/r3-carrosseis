@@ -7,7 +7,7 @@ Campos (todos os textos em português do Brasil, exatamente como aparecem no Win
 - `desktop` (opcional): 3 nomes de pastas na área de trabalho.
 - `hook`: {title (até ~27 caracteres), sub (até ~46), toast opcional {title, body}} – abertura de 4 s.
 - `reassure` (opcional): {title, sub} – 4 s, mostra "seus arquivos ficam salvos" com 3 vistos nas pastas. Se a dica não tiver a ver com arquivos, troque o texto (ex.: "Não precisa instalar nada.") .
-- `window`: {title: nome da janela (ex. "Configurações", "Gerenciador de Tarefas"), nav: lista do menu lateral (até 8 itens)}.
+- `window`: {title: nome da janela (ex. "Configurações", "Gerenciador de Tarefas"), nav: lista do menu lateral (até 8 itens), account (opcional): texto sob "Usuário" (padrão "Conta local")}.
 - `keys`: {keys: ["win","I"] ou ["Ctrl","Shift","Esc"]..., title, sub} – passo 1: atalho que abre a janela (6 s).
 - `pages`: lista de páginas da janela. Página: {title, nav (índice do item do menu ativo, opcional), subtitle (opcional), card (opcional) {title, tag, pct, text}, final (opcional) {button, total, done}, rows: [...]}.
   Linha: {name, desc?, size?, chev? (seta ›), color?} ou, em listas com caixa de seleção, {name, desc?, size, checked: true/false, warn?: "NÃO MARQUE"}.

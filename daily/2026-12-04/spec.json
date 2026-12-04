@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-04-localizar-dispositivo",
+ "hook": {
+  "title": "E se o notebook sumir?",
+  "sub": "Ligue isso antes de precisar."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Você só liga uma proteção."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade",
+   "Privacidade e segurança",
+   "Windows Update"
+  ],
+  "account": "Conta Microsoft"
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Privacidade e segurança",
+   "nav": 6,
+   "rows": [
+    {
+     "name": "Segurança do Windows",
+     "chev": true
+    },
+    {
+     "name": "Localizar meu dispositivo",
+     "chev": true
+    },
+    {
+     "name": "Localização",
+     "chev": true
+    },
+    {
+     "name": "Câmera",
+     "chev": true
+    },
+    {
+     "name": "Microfone",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Localizar meu dispositivo",
+   "nav": 6,
+   "subtitle": "Precisa de conta Microsoft de administrador.",
+   "rows": [
+    {
+     "name": "Localizar meu dispositivo",
+     "desc": "Desativado"
+    }
+   ]
+  },
+  {
+   "title": "Localizar meu dispositivo",
+   "nav": 6,
+   "subtitle": "Pronto! Deixe a Localização ligada também.",
+   "rows": [
+    {
+     "name": "Localizar meu dispositivo",
+     "desc": "Ativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Privacidade e segurança",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 6
+   }
+  },
+  {
+   "title": "Localizar meu dispositivo",
+   "sub": "Clique nessa opção da lista",
+   "click": {
+    "row": 1
+   }
+  },
+  {
+   "title": "Ligue a chave",
+   "sub": "Sumiu? account.microsoft.com/devices",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Seu notebook sumiu.",
+  "l2": "E agora?",
+  "sub": "Recurso grátis e nativo do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}

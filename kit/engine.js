@@ -26,6 +26,7 @@
 
   /* ---------- janela e menu lateral ---------- */
   var WIN = SPEC.window || { title: 'Configurações', nav: [] };
+  if (WIN.account) document.querySelector('.usub').textContent = WIN.account;
   $('winTitle').textContent = WIN.title;
   var nav = WIN.nav || [];
   var nh = '';
