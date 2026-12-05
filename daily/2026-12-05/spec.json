@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-05-cursor-de-texto",
+ "hook": {
+  "title": "Perde o cursor no texto?",
+  "sub": "Deixe ele bem destacado em 3 cliques."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Só muda o visual do cursor de texto."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade",
+   "nav": 7,
+   "rows": [
+    {
+     "name": "Tamanho do texto",
+     "chev": true
+    },
+    {
+     "name": "Efeitos visuais",
+     "chev": true
+    },
+    {
+     "name": "Ponteiro do mouse e toque",
+     "chev": true
+    },
+    {
+     "name": "Cursor de texto",
+     "desc": "Indicador, tamanho, cor e espessura",
+     "chev": true
+    },
+    {
+     "name": "Lupa",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Cursor de texto",
+   "nav": 7,
+   "subtitle": "Clique para ligar a primeira chave.",
+   "rows": [
+    {
+     "name": "Indicador do cursor de texto",
+     "desc": "Desativado"
+    },
+    {
+     "name": "Tamanho",
+     "desc": "Controle deslizante"
+    },
+    {
+     "name": "Cores recomendadas",
+     "desc": "Escolha a cor do indicador"
+    },
+    {
+     "name": "Espessura do cursor de texto",
+     "desc": "Controle deslizante"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Cursor de texto",
+   "nav": 7,
+   "subtitle": "Pronto! Ajuste o tamanho e a cor.",
+   "rows": [
+    {
+     "name": "Indicador do cursor de texto",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Tamanho",
+     "desc": "Controle deslizante"
+    },
+    {
+     "name": "Cores recomendadas",
+     "desc": "Escolha a cor do indicador"
+    },
+    {
+     "name": "Espessura do cursor de texto",
+     "desc": "Controle deslizante"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Acessibilidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 7
+   }
+  },
+  {
+   "title": "Abra Cursor de texto",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 3
+   }
+  },
+  {
+   "title": "Ligue o indicador",
+   "sub": "Indicador do cursor de texto",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "O cursor some",
+  "l2": "no meio do texto?",
+  "sub": "Recurso grátis que já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
