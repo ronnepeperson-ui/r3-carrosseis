@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-06-acesso-camera",
+ "hook": {
+  "title": "Quem usa sua câmera?",
+  "sub": "Veja e controle em 3 cliques."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Você só escolhe quem pode usar a câmera."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Privacidade e segurança",
+   "Windows Update"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Privacidade e segurança",
+   "nav": 6,
+   "rows": [
+    {
+     "name": "Segurança do Windows",
+     "chev": true
+    },
+    {
+     "name": "Localizar meu dispositivo",
+     "chev": true
+    },
+    {
+     "name": "Câmera",
+     "desc": "Aplicativos que podem usar a câmera",
+     "chev": true
+    },
+    {
+     "name": "Microfone",
+     "chev": true
+    },
+    {
+     "name": "Localização",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Privacidade > Câmera",
+   "nav": 6,
+   "subtitle": "Escolha quem pode usar a câmera.",
+   "rows": [
+    {
+     "name": "Acesso à câmera",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Aplicativos com acesso",
+     "desc": "Escolha um por um"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Privacidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 6
+   }
+  },
+  {
+   "title": "Abra Câmera",
+   "sub": "Veja quem pode usar a câmera",
+   "click": {
+    "row": 2
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Quem pode usar",
+  "l2": "a câmera do PC?",
+  "sub": "Ferramenta grátis que já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
