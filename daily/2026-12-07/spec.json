@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-07-bloquear-pc",
+ "hook": {"title": "Vai sair da mesa?", "sub": "Bloqueie o PC em 1 segundo."},
+ "reassure": {"title": "Nada fecha, nada se perde.", "sub": "Seus arquivos e programas ficam como estão."},
+ "window": {"title": "Windows", "nav": ["Seu PC"]},
+ "keys": {"keys": ["win", "L"], "title": "Aperte Windows + L", "sub": "O PC bloqueia na hora"},
+ "pages": [
+  {"title": "Tela de bloqueio", "rows": [
+    {"name": "PC bloqueado", "desc": "Ninguém mexe enquanto você sai"},
+    {"name": "Digitar PIN ou senha", "chev": true}
+  ]},
+  {"title": "Entrar de volta", "rows": [
+    {"name": "Digite seu PIN ou senha", "desc": "Só você entra", "chev": true},
+    {"name": "Programas abertos", "desc": "Continuam abertos"}
+  ]},
+  {"title": "Tudo como você deixou", "rows": [
+    {"name": "Documentos abertos", "desc": "No mesmo lugar"},
+    {"name": "Navegador", "desc": "No mesmo lugar"}
+  ]}
+ ],
+ "steps": [
+  {"title": "Volte e toque na tela", "sub": "Escolha digitar PIN ou senha", "click": {"row": 1}},
+  {"title": "Digite seu PIN ou senha", "sub": "Tudo volta como estava", "click": {"row": 0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Proteja seu PC", "l2": "em 1 segundo", "sub": "Atalho grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
