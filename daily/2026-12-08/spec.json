@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-08-iniciar-na-esquerda",
+ "hook": {"title": "Cadê o Iniciar no canto?", "sub": "Leve os ícones para a esquerda."},
+ "reassure": {"title": "Seus arquivos ficam salvos.", "sub": "Só muda o lugar dos ícones."},
+ "window": {"title": "Configurações", "nav": ["Sistema", "Bluetooth e dispositivos", "Rede e Internet", "Personalização", "Aplicativos", "Contas", "Hora e idioma", "Acessibilidade"]},
+ "keys": {"keys": ["win", "I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [
+    {"name": "Seu computador", "desc": "Windows 11"},
+    {"name": "Rede", "desc": "Conectado"},
+    {"name": "Atualização", "desc": "Em dia"}
+  ]},
+  {"title": "Personalização", "nav": 3, "rows": [
+    {"name": "Plano de fundo", "chev": true},
+    {"name": "Cores", "chev": true},
+    {"name": "Temas", "chev": true},
+    {"name": "Tela de bloqueio", "chev": true},
+    {"name": "Iniciar", "chev": true},
+    {"name": "Barra de tarefas", "desc": "Itens e comportamentos", "chev": true}
+  ]},
+  {"title": "Barra de tarefas", "nav": 3, "rows": [
+    {"name": "Itens da barra de tarefas", "chev": true},
+    {"name": "Ícones da bandeja do sistema", "chev": true},
+    {"name": "Comportamentos da barra de tarefas", "desc": "Alinhamento e outras opções", "chev": true}
+  ]},
+  {"title": "Comportamentos", "nav": 3, "rows": [
+    {"name": "Alinhamento da barra de tarefas", "desc": "Centro", "chev": true}
+  ]},
+  {"title": "Alinhamento", "nav": 3, "subtitle": "Alinhamento da barra de tarefas", "rows": [
+    {"name": "Esquerda"},
+    {"name": "Centro", "desc": "Selecionado"}
+  ]},
+  {"title": "Comportamentos", "nav": 3, "rows": [
+    {"name": "Alinhamento da barra de tarefas", "desc": "Esquerda", "chev": true}
+  ]}
+ ],
+ "steps": [
+  {"title": "Clique em Personalização", "sub": "Depois em Barra de tarefas", "click": [{"nav": 3}, {"row": 5}]},
+  {"title": "Abra Comportamentos", "sub": "Comportamentos da barra de tarefas", "click": {"row": 2}},
+  {"title": "Escolha Esquerda", "sub": "Em Alinhamento da barra de tarefas", "click": [{"row": 0}, {"row": 0}]}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Saudade do Iniciar", "l2": "lá no cantinho?", "sub": "Ajuste grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
