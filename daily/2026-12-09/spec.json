@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-09-pastas-no-iniciar",
+ "hook": {"title": "Cadê sua pasta Downloads?", "sub": "Deixe a 1 clique no menu Iniciar."},
+ "reassure": {"title": "Seus arquivos ficam salvos.", "sub": "Só cria atalhos no menu Iniciar."},
+ "window": {"title": "Configurações", "nav": ["Sistema", "Bluetooth e dispositivos", "Rede e Internet", "Personalização", "Aplicativos", "Contas", "Hora e idioma", "Acessibilidade"]},
+ "keys": {"keys": ["win", "I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [
+    {"name": "Seu computador", "desc": "Windows 11"},
+    {"name": "Rede", "desc": "Conectado"},
+    {"name": "Atualização", "desc": "Em dia"}
+  ]},
+  {"title": "Personalização", "nav": 3, "rows": [
+    {"name": "Plano de fundo", "chev": true},
+    {"name": "Cores", "chev": true},
+    {"name": "Temas", "chev": true},
+    {"name": "Tela de bloqueio", "chev": true},
+    {"name": "Iniciar", "desc": "Aplicativos recentes, pastas", "chev": true},
+    {"name": "Barra de tarefas", "chev": true}
+  ]},
+  {"title": "Iniciar", "nav": 3, "rows": [
+    {"name": "Layout", "chev": true},
+    {"name": "Pastas", "desc": "Aparecem ao lado do botão liga/desliga", "chev": true}
+  ]},
+  {"title": "Pastas", "nav": 3, "rows": [
+    {"name": "Configurações", "desc": "Desativado"},
+    {"name": "Explorador de Arquivos", "desc": "Desativado"},
+    {"name": "Documentos", "desc": "Desativado"},
+    {"name": "Downloads", "desc": "Desativado"},
+    {"name": "Imagens", "desc": "Desativado"}
+  ]},
+  {"title": "Pastas", "nav": 3, "rows": [
+    {"name": "Configurações", "desc": "Desativado"},
+    {"name": "Explorador de Arquivos", "desc": "Desativado"},
+    {"name": "Documentos", "desc": "Desativado"},
+    {"name": "Downloads", "desc": "Ativado"},
+    {"name": "Imagens", "desc": "Desativado"}
+  ]}
+ ],
+ "steps": [
+  {"title": "Clique em Personalização", "sub": "Depois em Iniciar", "click": [{"nav": 3}, {"row": 4}]},
+  {"title": "Abra Pastas", "sub": "Fica dentro de Iniciar", "click": {"row": 1}},
+  {"title": "Ative a pasta Downloads", "sub": "Ou outra que você mais usa", "click": {"row": 3}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Downloads a 1 clique", "l2": "no menu Iniciar?", "sub": "Atalho grátis, já vem no Windows.", "cta": "Veja como no próximo story"}
+}
