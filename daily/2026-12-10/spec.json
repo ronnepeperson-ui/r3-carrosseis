@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-10-tela-virada",
+ "hook": {
+  "title": "Sua tela virou de lado?",
+  "sub": "Dá pra desvirar em poucos cliques."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "É só um ajuste de como a tela aparece."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    }
+   ]
+  },
+  {
+   "title": "Sistema",
+   "nav": 0,
+   "rows": [
+    {
+     "name": "Tela",
+     "desc": "Monitores, brilho, perfil de exibição",
+     "chev": true
+    },
+    {
+     "name": "Som",
+     "chev": true
+    },
+    {
+     "name": "Notificações",
+     "chev": true
+    },
+    {
+     "name": "Energia e bateria",
+     "chev": true
+    },
+    {
+     "name": "Armazenamento",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Tela",
+   "nav": 0,
+   "rows": [
+    {
+     "name": "Brilho",
+     "chev": true
+    },
+    {
+     "name": "Luz noturna",
+     "chev": true
+    },
+    {
+     "name": "Escala",
+     "chev": true
+    },
+    {
+     "name": "Resolução da tela",
+     "chev": true
+    },
+    {
+     "name": "Orientação da tela",
+     "desc": "Retrato",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Orientação da tela",
+   "nav": 0,
+   "rows": [
+    {
+     "name": "Paisagem",
+     "desc": "Tela deitada, o normal"
+    },
+    {
+     "name": "Retrato",
+     "desc": "Tela em pé"
+    }
+   ]
+  },
+  {
+   "title": "Tela",
+   "nav": 0,
+   "subtitle": "Confirme, senão a tela volta sozinha.",
+   "rows": [
+    {
+     "name": "Manter alterações"
+    },
+    {
+     "name": "Reverter"
+    }
+   ]
+  },
+  {
+   "title": "Tela",
+   "nav": 0,
+   "rows": [
+    {
+     "name": "Brilho",
+     "chev": true
+    },
+    {
+     "name": "Luz noturna",
+     "chev": true
+    },
+    {
+     "name": "Escala",
+     "chev": true
+    },
+    {
+     "name": "Resolução da tela",
+     "chev": true
+    },
+    {
+     "name": "Orientação da tela",
+     "desc": "Paisagem",
+     "chev": true
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Sistema",
+   "sub": "Depois em Tela",
+   "click": [
+    {
+     "nav": 0
+    },
+    {
+     "row": 0
+    }
+   ]
+  },
+  {
+   "title": "Abra Orientação da tela",
+   "sub": "Fica logo abaixo da resolução",
+   "click": {
+    "row": 4
+   }
+  },
+  {
+   "title": "Escolha Paisagem",
+   "sub": "É a posição normal do monitor",
+   "click": {
+    "row": 0
+   }
+  },
+  {
+   "title": "Clique em Manter alterações",
+   "sub": "Senão a tela volta como estava",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Tela virou de lado?",
+  "l2": "Desvire sem pânico.",
+  "sub": "Ajuste grátis, já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
