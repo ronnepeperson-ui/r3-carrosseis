@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-11-restaurar-da-lixeira",
+ "hook": {"title": "Apagou arquivo sem querer?", "sub": "Ele pode estar na Lixeira."},
+ "reassure": {"title": "Calma, dá pra recuperar.", "sub": "Se a Lixeira não foi esvaziada."},
+ "window": {"title": "Windows", "nav": ["Área de Trabalho", "Downloads", "Documentos", "Imagens", "Lixeira"]},
+ "keys": {"keys": ["win", "S"], "title": "Abra a Pesquisa", "sub": "Aperte Windows e a letra S"},
+ "pages": [
+  {"title": "Pesquisar", "subtitle": "Você digitou: Lixeira", "rows": [{"name": "Lixeira", "desc": "Aplicativo"}]},
+  {"title": "Lixeira", "nav": 4, "rows": [{"name": "Orçamento.docx", "desc": "Arquivo apagado"}, {"name": "Foto da viagem.jpg", "desc": "Arquivo apagado"}, {"name": "Planilha.xlsx", "desc": "Arquivo apagado"}]},
+  {"title": "Orçamento.docx", "nav": 4, "subtitle": "Menu do botão direito", "rows": [{"name": "Restaurar"}, {"name": "Recortar"}, {"name": "Excluir"}, {"name": "Propriedades"}]},
+  {"title": "Lixeira", "nav": 4, "subtitle": "Orçamento.docx voltou pro lugar dele.", "rows": [{"name": "Foto da viagem.jpg", "desc": "Arquivo apagado"}, {"name": "Planilha.xlsx", "desc": "Arquivo apagado"}]}
+ ],
+ "steps": [
+  {"title": "Digite Lixeira", "sub": "E clique nela para abrir", "click": {"row": 0}},
+  {"title": "Botão direito no arquivo", "sub": "No que você quer de volta", "click": {"row": 0}},
+  {"title": "Clique em Restaurar", "sub": "Ele volta pra pasta de origem", "click": {"row": 0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Apagou sem querer?", "l2": "Olhe aqui primeiro.", "sub": "A Lixeira já vem grátis no Windows.", "cta": "Veja como no próximo story"}
+}
