@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-12-audio-mono",
+ "hook": {
+  "title": "Ouvindo com um fone só?",
+  "sub": "Parte do som pode ir pro outro lado."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Só muda o jeito de tocar o som."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade",
+   "nav": 7,
+   "rows": [
+    {
+     "name": "Tamanho do texto",
+     "chev": true
+    },
+    {
+     "name": "Efeitos visuais",
+     "chev": true
+    },
+    {
+     "name": "Lupa",
+     "chev": true
+    },
+    {
+     "name": "Filtros de cor",
+     "chev": true
+    },
+    {
+     "name": "Narrador",
+     "chev": true
+    },
+    {
+     "name": "Áudio",
+     "desc": "Áudio mono e notificações",
+     "chev": true
+    },
+    {
+     "name": "Legendas",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Áudio",
+   "nav": 7,
+   "subtitle": "Clique para ligar a chave.",
+   "rows": [
+    {
+     "name": "Áudio mono",
+     "desc": "Desativado"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Áudio",
+   "nav": 7,
+   "subtitle": "Voltou aos dois fones? Desligue a chave.",
+   "rows": [
+    {
+     "name": "Áudio mono",
+     "desc": "Ativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Acessibilidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 7
+   }
+  },
+  {
+   "title": "Abra Áudio",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 5
+   }
+  },
+  {
+   "title": "Ligue o Áudio mono",
+   "sub": "Os dois lados viram um só",
+   "click": {
+    "row": 0
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Usa um fone só?",
+  "l2": "E o outro lado?",
+  "sub": "Recurso grátis que já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
