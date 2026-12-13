@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-13-efeitos-de-animacao",
+ "hook": {
+  "title": "Janelas demorando a abrir?",
+  "sub": "Um ajuste deixa a tela mais direta."
+ },
+ "reassure": {
+  "title": "Seus arquivos ficam salvos.",
+  "sub": "Só muda o visual das janelas."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade",
+   "nav": 7,
+   "rows": [
+    {
+     "name": "Tamanho do texto",
+     "chev": true
+    },
+    {
+     "name": "Efeitos visuais",
+     "chev": true
+    },
+    {
+     "name": "Ponteiro do mouse e toque",
+     "chev": true
+    },
+    {
+     "name": "Cursor de texto",
+     "chev": true
+    },
+    {
+     "name": "Lupa",
+     "chev": true
+    },
+    {
+     "name": "Filtros de cor",
+     "chev": true
+    },
+    {
+     "name": "Narrador",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Clique para desligar a chave.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem"
+    },
+    {
+     "name": "Efeitos de transparência"
+    },
+    {
+     "name": "Efeitos de animação",
+     "desc": "Ativado"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Quer de volta? É só ligar a chave.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem"
+    },
+    {
+     "name": "Efeitos de transparência"
+    },
+    {
+     "name": "Efeitos de animação",
+     "desc": "Desativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Acessibilidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 7
+   }
+  },
+  {
+   "title": "Abra Efeitos visuais",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 1
+   }
+  },
+  {
+   "title": "Desligue as animações",
+   "sub": "Janelas passam a abrir direto",
+   "click": {
+    "row": 2
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Seu PC parece lento?",
+  "l2": "Olhe as animações.",
+  "sub": "Ajuste grátis que já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
