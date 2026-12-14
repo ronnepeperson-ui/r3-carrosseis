@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-14-layout-teclado",
+ "chip": "EXEMPLO · layouts variam por PC",
+ "hook": {"title": "Teclado escrevendo errado?", "sub": "Cadê o Ç? E os acentos?"},
+ "reassure": {"title": "Seus arquivos ficam salvos.", "sub": "Você só troca o layout do teclado."},
+ "window": {"title": "Windows", "nav": ["Teclado"]},
+ "keys": {"keys": ["win", "Espaço"], "title": "Aperte Windows + Espaço", "sub": "Abre a lista de layouts do teclado"},
+ "pages": [
+  {"title": "Layouts do teclado", "nav": 0, "subtitle": "Nada muda? Só há um layout instalado.", "rows": [
+    {"name": "Estados Unidos (Internacional)", "desc": "Para teclado sem a tecla Ç"},
+    {"name": "Português (Brasil ABNT2)", "desc": "Para teclado com a tecla Ç"}
+  ]},
+  {"title": "Layout escolhido", "nav": 0, "subtitle": "Agora solte as teclas e teste.", "rows": [
+    {"name": "Português (Brasil ABNT2)", "desc": "Selecionado"},
+    {"name": "Campo de texto", "desc": "Clique aqui e digite", "chev": true}
+  ]},
+  {"title": "Teste de digitação", "nav": 0, "rows": [
+    {"name": "ação, coração, você", "desc": "Ç e acentos saindo certo"},
+    {"name": "Não achou o seu layout?", "desc": "Hora e idioma > Idioma e região"}
+  ]}
+ ],
+ "steps": [
+  {"title": "Toque Espaço até o ABNT2", "sub": "Se o seu teclado tem a tecla Ç", "click": {"row": 1}},
+  {"title": "Solte e teste o Ç", "sub": "Clique num campo de texto e digite", "click": {"row": 1}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "O Ç sumiu do", "l2": "seu teclado?", "sub": "Atalho grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
