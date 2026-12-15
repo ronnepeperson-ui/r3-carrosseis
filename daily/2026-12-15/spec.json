@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-15-mostrar-area-de-trabalho",
+ "hook": {"title": "Janelas demais na tela?", "sub": "Limpe tudo com um atalho só."},
+ "reassure": {"title": "Nada é fechado nem apagado.", "sub": "Seus programas só ficam escondidos."},
+ "window": {"title": "Windows", "nav": ["Janelas"]},
+ "keys": {"keys": ["win", "D"], "title": "Aperte Windows + D", "sub": "Mostra e oculta a área de trabalho"},
+ "pages": [
+  {"title": "Tela cheia de janelas", "nav": 0, "subtitle": "Navegador, documento e planilha abertos.", "rows": [
+    {"name": "Navegador", "desc": "Aberto na frente", "chev": true},
+    {"name": "Documento", "desc": "Aberto", "chev": true},
+    {"name": "Planilha", "desc": "Aberta", "chev": true}
+  ]},
+  {"title": "Área de trabalho livre", "nav": 0, "subtitle": "Todas as janelas ficaram escondidas.", "rows": [
+    {"name": "Seus ícones e pastas", "desc": "Agora aparecem na tela"},
+    {"name": "Aperte Windows + D de novo", "desc": "As janelas voltam como estavam", "chev": true}
+  ]},
+  {"title": "Janelas de volta", "nav": 0, "rows": [
+    {"name": "Navegador", "desc": "Aberto de novo"},
+    {"name": "Documento", "desc": "Aberto de novo"},
+    {"name": "Planilha", "desc": "Aberta de novo"}
+  ]}
+ ],
+ "steps": [
+  {"title": "Veja a área de trabalho", "sub": "As janelas somem, nada é fechado", "click": {"row": 0}},
+  {"title": "Aperte Windows + D de novo", "sub": "Tudo volta como estava", "click": {"row": 1}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Tela lotada de", "l2": "janelas abertas?", "sub": "Atalho grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
