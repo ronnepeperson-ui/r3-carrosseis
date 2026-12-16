@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-16-fixar-acesso-rapido",
+ "chip": "EXEMPLO · pastas variam por PC",
+ "hook": {"title": "Caçando pasta toda hora?", "sub": "Deixe ela a um clique de distância."},
+ "reassure": {"title": "A pasta não sai do lugar.", "sub": "Fixar só cria um atalho para ela."},
+ "window": {"title": "Explorador de Arquivos", "nav": ["Início", "Galeria", "Área de Trabalho", "Downloads", "Documentos", "Imagens"]},
+ "keys": {"keys": ["win", "E"], "title": "Abra o Explorador", "sub": "Aperte Windows e a letra E"},
+ "pages": [
+  {"title": "Início", "nav": 0, "rows": [
+    {"name": "Área de Trabalho", "desc": "Pasta", "chev": true},
+    {"name": "Downloads", "desc": "Pasta", "chev": true},
+    {"name": "Documentos", "desc": "Pasta", "chev": true}
+  ]},
+  {"title": "Documentos", "nav": 4, "rows": [
+    {"name": "Fotos da família", "desc": "Pasta de arquivos", "chev": true},
+    {"name": "Trabalho", "desc": "Pasta de arquivos", "chev": true},
+    {"name": "Contas", "desc": "Pasta de arquivos", "chev": true}
+  ]},
+  {"title": "Menu da pasta Trabalho", "nav": 4, "subtitle": "Aparece com o botão direito do mouse.", "rows": [
+    {"name": "Abrir"},
+    {"name": "Fixar no Acesso rápido"},
+    {"name": "Propriedades"}
+  ]},
+  {"title": "Início", "nav": 0, "subtitle": "Acesso rápido", "rows": [
+    {"name": "Trabalho", "desc": "Fixada: um clique e abriu", "chev": true},
+    {"name": "Downloads", "desc": "Pasta", "chev": true},
+    {"name": "Documentos", "desc": "Pasta", "chev": true}
+  ]}
+ ],
+ "steps": [
+  {"title": "Clique em Documentos", "sub": "Ou vá até onde sua pasta está", "click": {"nav": 4}},
+  {"title": "Botão direito na pasta", "sub": "A que você mais usa", "click": {"row": 1}},
+  {"title": "Fixar no Acesso rápido", "sub": "Ela aparece no Início", "click": {"row": 1}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Aquela pasta que", "l2": "você vive caçando?", "sub": "Recurso grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
