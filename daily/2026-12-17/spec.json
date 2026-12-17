@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-17-projetar-tela",
+ "chip": "Antes: ligue a TV ou o projetor no PC",
+ "hook": {"title": "Quer o PC na TV?", "sub": "Um atalho resolve em segundos."},
+ "reassure": {"title": "Seus arquivos ficam salvos.", "sub": "Só muda onde a imagem aparece."},
+ "window": {"title": "Projetar a tela", "nav": [], "account": "Windows 11"},
+ "keys": {"keys": ["win", "P"], "title": "Abra o menu Projetar", "sub": "Aperte Windows e a letra P"},
+ "pages": [
+  {"title": "Projetar", "subtitle": "Principais opções", "rows": [
+    {"name": "Somente tela do computador", "size": "Ligado"},
+    {"name": "Duplicar"},
+    {"name": "Estender"}
+  ]},
+  {"title": "Projetar", "subtitle": "Principais opções", "rows": [
+    {"name": "Somente tela do computador"},
+    {"name": "Duplicar", "size": "Ligado"},
+    {"name": "Estender"}
+  ]},
+  {"title": "Projetar", "subtitle": "Principais opções", "rows": [
+    {"name": "Somente tela do computador"},
+    {"name": "Duplicar"},
+    {"name": "Estender", "size": "Ligado"}
+  ]},
+  {"title": "Projetar", "subtitle": "Principais opções", "rows": [
+    {"name": "Somente tela do computador", "size": "Ligado"},
+    {"name": "Duplicar"},
+    {"name": "Estender"}
+  ]}
+ ],
+ "steps": [
+  {"title": "Clique em Duplicar", "sub": "Mesma imagem no PC e na TV", "click": {"row": 1}},
+  {"title": "Ou clique em Estender", "sub": "A TV vira uma segunda tela", "click": {"row": 2}},
+  {"title": "Terminou? Volte ao normal", "sub": "Somente tela do computador", "click": {"row": 0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Passar a tela do PC", "l2": "para a TV?", "sub": "Recurso grátis que já vem no Windows.", "cta": "Veja como no próximo story"}
+}
