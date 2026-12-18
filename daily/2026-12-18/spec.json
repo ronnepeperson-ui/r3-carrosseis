@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-18-teste-microfone",
+ "hook": {"title": "Ninguém te ouve na call?", "sub": "Teste seu microfone em 4 cliques."},
+ "reassure": {"title": "Não precisa instalar nada.", "sub": "É um teste nativo do Windows."},
+ "window": {"title": "Configurações", "nav": ["Sistema","Bluetooth e dispositivos","Rede e Internet","Personalização","Aplicativos","Contas","Hora e idioma","Acessibilidade"]},
+ "keys": {"keys": ["win","I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name": "Seu computador", "desc": "Windows 11"},{"name": "Rede", "desc": "Conectado"},{"name": "Atualização", "desc": "Em dia"},{"name": "Personalização"}]},
+  {"title": "Sistema", "nav": 0, "rows": [
+   {"name": "Tela", "desc": "Brilho, luz noturna, perfil de exibição", "chev": true},
+   {"name": "Som", "desc": "Níveis de volume, saída, entrada", "chev": true},
+   {"name": "Notificações", "desc": "Alertas de aplicativos e do sistema", "chev": true},
+   {"name": "Energia", "desc": "Bateria, tempo de tela, modo de energia", "chev": true}]},
+  {"title": "Sistema > Som", "nav": 0, "subtitle": "Entrada", "rows": [
+   {"name": "Alto-falantes", "desc": "Saída", "chev": true},
+   {"name": "Microfone", "desc": "Entrada", "chev": true}]},
+  {"title": "Propriedades do microfone", "nav": 0, "subtitle": "Configurações de entrada", "final": {"button": "Iniciar teste", "busy": "Testando…", "total": "Fale normalmente.", "done": "Microfone ok!"}, "rows": [
+   {"name": "Volume de entrada", "desc": "Controle deslizante"}]}
+ ],
+ "steps": [
+  {"title": "Clique em Sistema", "sub": "Depois em Som", "click": [{"nav": 0},{"row": 1}]},
+  {"title": "Clique em Microfone", "sub": "Na parte de Entrada", "click": {"row": 1}},
+  {"title": "Clique em Iniciar teste", "sub": "Fale e veja a barra mexer", "click": {"button": true}, "final": true, "sub2": "Barra mexeu? O microfone funciona!"}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Ninguém te ouve", "l2": "na videochamada?", "sub": "Teste grátis, ferramenta nativa do Windows.", "cta": "Veja como no próximo story"}
+}
