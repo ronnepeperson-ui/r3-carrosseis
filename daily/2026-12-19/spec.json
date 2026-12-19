@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19-botao-mouse",
+ "hook": {"title": "Canhoto no mouse?", "sub": "Inverta os botões em 3 passos."},
+ "reassure": {"title": "Nada é apagado.", "sub": "Dá pra desfazer no mesmo lugar."},
+ "window": {"title": "Configurações", "nav": ["Sistema", "Bluetooth e dispositivos", "Rede e Internet", "Personalização", "Aplicativos", "Contas", "Hora e idioma", "Acessibilidade"]},
+ "keys": {"keys": ["win", "I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name": "Seu computador", "desc": "Windows 11"}, {"name": "Rede", "desc": "Conectado"}, {"name": "Atualização", "desc": "Em dia"}, {"name": "Personalização"}]},
+  {"title": "Bluetooth e dispositivos", "nav": 1, "rows": [{"name": "Dispositivos", "desc": "Mouse, teclado, caneta, fones", "chev": true}, {"name": "Impressoras e scanners", "desc": "Preferências, solução de problemas", "chev": true}, {"name": "Mouse", "desc": "Botões, velocidade do ponteiro, rolagem", "chev": true}, {"name": "Teclado", "desc": "Digitação e atalhos", "chev": true}]},
+  {"title": "Bluetooth e dispositivos > Mouse", "nav": 1, "subtitle": "Clique para escolher o botão principal.", "rows": [{"name": "Botão principal do mouse", "desc": "Esquerdo", "chev": true}, {"name": "Velocidade do ponteiro do mouse", "chev": true}, {"name": "Rolagem do mouse", "chev": true}]},
+  {"title": "Bluetooth e dispositivos > Mouse", "nav": 1, "subtitle": "Pronto! Agora o botão direito é o principal.", "rows": [{"name": "Botão principal do mouse", "desc": "Direito"}, {"name": "Velocidade do ponteiro do mouse"}, {"name": "Rolagem do mouse"}]}
+ ],
+ "steps": [
+  {"title": "Abra o item Mouse", "sub": "Bluetooth e dispositivos > Mouse", "click": [{"nav": 1}, {"row": 2}]},
+  {"title": "Troque o botão principal", "sub": "Escolha Direito (ou volte a Esquerdo)", "click": {"row": 0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Mouse parece", "l2": "ao contrário?", "sub": "Ajuste nativo e grátis do Windows.", "cta": "Veja como no próximo story"}
+}
