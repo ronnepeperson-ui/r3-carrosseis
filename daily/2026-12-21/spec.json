@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-21-notificacoes-por-app",
+ "chip": "EXEMPLO · apps variam por PC",
+ "hook": {
+  "title": "Alerta chato toda hora?",
+  "sub": "Silencie só aquele app. 3 cliques."
+ },
+ "reassure": {
+  "title": "O app continua funcionando.",
+  "sub": "Só param os avisos dele."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Sistema",
+   "nav": 0,
+   "rows": [
+    {
+     "name": "Tela",
+     "chev": true
+    },
+    {
+     "name": "Som",
+     "chev": true
+    },
+    {
+     "name": "Notificações",
+     "chev": true
+    },
+    {
+     "name": "Energia e bateria",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Sistema > Notificações",
+   "nav": 0,
+   "subtitle": "Notificações de aplicativos e outros remetentes",
+   "rows": [
+    {
+     "name": "Navegador",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Aplicativo de mensagens",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Jogos",
+     "desc": "Ativado"
+    }
+   ]
+  },
+  {
+   "title": "Sistema > Notificações",
+   "nav": 0,
+   "subtitle": "Quer de volta? É só ligar a chave.",
+   "rows": [
+    {
+     "name": "Navegador",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Aplicativo de mensagens",
+     "desc": "Desativado"
+    },
+    {
+     "name": "Jogos",
+     "desc": "Ativado"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Sistema",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 0
+   }
+  },
+  {
+   "title": "Abra Notificações",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 2
+   }
+  },
+  {
+   "title": "Desligue o app chato",
+   "sub": "Chave ao lado do nome dele",
+   "click": {
+    "row": 1
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Aquele app não para",
+  "l2": "de te avisar?",
+  "sub": "Ferramenta gratuita do próprio Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
