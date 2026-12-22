@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-22-painel-visualizacao",
+ "hook": {"title": "Abrir arquivo só pra ver?", "sub": "Dá pra espiar sem abrir. 4 passos."},
+ "reassure": {"title": "Nada é aberto nem mudado.", "sub": "Você só espia o conteúdo ao lado."},
+ "window": {"title": "Explorador de Arquivos", "nav": ["Início","Galeria","Área de Trabalho","Downloads","Documentos","Imagens","Músicas","Vídeos"]},
+ "keys": {"keys": ["win","E"], "title": "Abra o Explorador", "sub": "Aperte Windows e a letra E"},
+ "pages": [
+  {"title": "Documentos", "nav": 4, "rows": [
+    {"name": "Novo"}, {"name": "Classificar", "chev": true}, {"name": "Exibir", "chev": true}, {"name": "Ver mais", "chev": true}]},
+  {"title": "Exibir", "nav": 4, "rows": [
+    {"name": "Ícones grandes"}, {"name": "Detalhes"}, {"name": "Mostrar", "chev": true}]},
+  {"title": "Exibir > Mostrar", "nav": 4, "rows": [
+    {"name": "Painel de navegação", "checked": true},
+    {"name": "Painel de detalhes", "checked": false},
+    {"name": "Painel de visualização", "checked": false},
+    {"name": "Itens ocultos", "checked": false}]},
+  {"title": "Documentos", "nav": 4, "rows": [
+    {"name": "Foto da viagem.jpg", "desc": "Selecionado: a prévia aparece ao lado"}, {"name": "Orçamento.docx"}, {"name": "Currículo.docx"}]}
+ ],
+ "steps": [
+  {"title": "Clique em Exibir", "sub": "No alto da janela", "click": {"row": 2}},
+  {"title": "Passe em Mostrar", "sub": "Fica no fim do menu", "click": {"row": 2}},
+  {"title": "Painel de visualização", "sub": "Clique para marcar a opção", "click": {"row": 2}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Veja o arquivo", "l2": "sem nem abrir.", "sub": "Recurso gratuito do próprio Windows.", "cta": "Veja como no próximo story"}
+}
