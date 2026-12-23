@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-23-escala-tela",
+ "chip": "EXEMPLO · valores variam por PC",
+ "hook": {"title": "Letra pequena demais?", "sub": "Aumente tudo na tela em 4 passos."},
+ "reassure": {"title": "Seus arquivos ficam salvos.", "sub": "Dá pra voltar ao tamanho de antes."},
+ "window": {"title": "Configurações", "nav": ["Sistema","Bluetooth e dispositivos","Rede e Internet","Personalização","Aplicativos","Contas","Hora e idioma","Acessibilidade"]},
+ "keys": {"keys": ["win","I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name": "Seu computador", "desc": "Windows 11"},{"name": "Rede", "desc": "Conectado"},{"name": "Atualização", "desc": "Em dia"},{"name": "Personalização"}]},
+  {"title": "Sistema", "nav": 0, "rows": [
+   {"name": "Tela", "desc": "Brilho, luz noturna, escala", "chev": true},
+   {"name": "Som", "desc": "Níveis de volume, saída, entrada", "chev": true},
+   {"name": "Notificações", "desc": "Alertas de aplicativos e do sistema", "chev": true},
+   {"name": "Energia", "desc": "Bateria, tempo de tela, modo de energia", "chev": true}]},
+  {"title": "Sistema > Tela", "nav": 0, "rows": [
+   {"name": "Brilho", "chev": true},
+   {"name": "Luz noturna", "chev": true},
+   {"name": "Escala", "desc": "100%", "chev": true},
+   {"name": "Resolução da tela", "chev": true}]},
+  {"title": "Escala", "nav": 0, "subtitle": "Tamanho do texto e dos aplicativos", "rows": [
+   {"name": "100%"},
+   {"name": "125% (recomendado)"},
+   {"name": "150%"}]},
+  {"title": "Sistema > Tela", "nav": 0, "rows": [
+   {"name": "Brilho", "chev": true},
+   {"name": "Luz noturna", "chev": true},
+   {"name": "Escala", "desc": "125% (recomendado)", "chev": true},
+   {"name": "Resolução da tela", "chev": true}]}
+ ],
+ "steps": [
+  {"title": "Clique em Sistema", "sub": "Depois em Tela", "click": [{"nav": 0},{"row": 0}]},
+  {"title": "Clique em Escala", "sub": "Controla o tamanho de tudo", "click": {"row": 2}},
+  {"title": "Escolha uma opção maior", "sub": "A recomendada costuma servir", "click": {"row": 1}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Letras miúdas", "l2": "na sua tela?", "sub": "Ajuste grátis, nativo do Windows.", "cta": "Veja como no próximo story"}
+}
