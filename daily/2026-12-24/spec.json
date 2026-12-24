@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-24-teclas-alternancia",
+ "hook": {"title": "Digitando TUDO MAIÚSCULO?", "sub": "Faça o PC avisar com um som."},
+ "reassure": {"title": "Não precisa instalar nada.", "sub": "É um recurso do próprio Windows."},
+ "window": {"title": "Configurações", "nav": ["Sistema","Bluetooth e dispositivos","Rede e Internet","Personalização","Aplicativos","Contas","Hora e idioma","Acessibilidade"]},
+ "keys": {"keys": ["win","I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name": "Seu computador", "desc": "Windows 11"},{"name": "Rede", "desc": "Conectado"},{"name": "Atualização", "desc": "Em dia"},{"name": "Personalização"}]},
+  {"title": "Acessibilidade", "nav": 7, "rows": [
+   {"name": "Tamanho do texto", "chev": true},
+   {"name": "Áudio", "chev": true},
+   {"name": "Legendas", "chev": true},
+   {"name": "Teclado", "desc": "Teclas de aderência, filtro e alternância", "chev": true},
+   {"name": "Mouse", "chev": true}]},
+  {"title": "Acessibilidade > Teclado", "nav": 7, "rows": [
+   {"name": "Teclas de aderência", "desc": "Desligado", "chev": true},
+   {"name": "Teclas de filtro", "desc": "Desligado", "chev": true},
+   {"name": "Teclas de alternância", "desc": "Som ao apertar Caps Lock", "chev": true}]},
+  {"title": "Acessibilidade > Teclado", "nav": 7, "rows": [
+   {"name": "Teclas de aderência", "desc": "Desligado", "chev": true},
+   {"name": "Teclas de filtro", "desc": "Desligado", "chev": true},
+   {"name": "Teclas de alternância", "desc": "Ligado · apita no Caps Lock", "chev": true}]}
+ ],
+ "steps": [
+  {"title": "Clique em Acessibilidade", "sub": "Depois em Teclado", "click": [{"nav": 7},{"row": 3}]},
+  {"title": "Ligue Teclas de alternância", "sub": "Agora o Caps Lock apita", "click": {"row": 2}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Texto saindo", "l2": "em MAIÚSCULAS?", "sub": "Ferramenta grátis, nativa do Windows.", "cta": "Veja como no próximo story"}
+}
