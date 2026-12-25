@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-25-icone-este-computador",
+ "hook": {
+  "title": "Sumiu o Este Computador?",
+  "sub": "Traga de volta em 4 cliques."
+ },
+ "reassure": {
+  "title": "Não apaga nada.",
+  "sub": "É só um atalho na sua tela."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Personalização",
+   "nav": 3,
+   "rows": [
+    {
+     "name": "Plano de fundo",
+     "chev": true
+    },
+    {
+     "name": "Cores",
+     "chev": true
+    },
+    {
+     "name": "Temas",
+     "desc": "Instalar, criar, gerenciar",
+     "chev": true
+    },
+    {
+     "name": "Tela de bloqueio",
+     "chev": true
+    },
+    {
+     "name": "Iniciar",
+     "chev": true
+    },
+    {
+     "name": "Barra de tarefas",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Personalização > Temas",
+   "nav": 3,
+   "rows": [
+    {
+     "name": "Plano de fundo",
+     "chev": true
+    },
+    {
+     "name": "Cores",
+     "chev": true
+    },
+    {
+     "name": "Sons",
+     "chev": true
+    },
+    {
+     "name": "Configurações do ícone da área de trabalho",
+     "chev": true
+    },
+    {
+     "name": "Cursor do mouse",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Ícones da área de trabalho",
+   "nav": 3,
+   "subtitle": "Escolha os ícones que quer ver.",
+   "final": {
+    "button": "OK",
+    "busy": "Aplicando…",
+    "total": "Este Computador selecionado",
+    "done": "Pronto! Ícone na tela"
+   },
+   "rows": [
+    {
+     "name": "Este Computador",
+     "desc": "Mostrar na área de trabalho"
+    },
+    {
+     "name": "Lixeira",
+     "desc": "Mostrar na área de trabalho"
+    },
+    {
+     "name": "Rede",
+     "desc": "Mostrar na área de trabalho"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Personalização",
+   "sub": "Depois em Temas",
+   "click": [
+    {
+     "nav": 3
+    },
+    {
+     "row": 2
+    }
+   ]
+  },
+  {
+   "title": "Abra Configurações do ícone",
+   "sub": "Na lista de Temas",
+   "click": {
+    "row": 3
+   }
+  },
+  {
+   "title": "Escolha Este Computador",
+   "sub": "E clique em OK",
+   "click": {
+    "button": true
+   },
+   "final": true,
+   "sub2": "Pronto: o ícone apareceu!"
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Sua área de trabalho",
+  "l2": "está pelada?",
+  "sub": "Ferramenta grátis, nativa do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
