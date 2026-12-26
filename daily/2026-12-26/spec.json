@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-26-cor-de-destaque",
+ "hook": {
+  "title": "Windows sem graça?",
+  "sub": "Mude a cor em 3 cliques."
+ },
+ "reassure": {
+  "title": "Não apaga nada.",
+  "sub": "Só muda o visual do Windows."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Personalização",
+   "nav": 3,
+   "rows": [
+    {
+     "name": "Plano de fundo",
+     "chev": true
+    },
+    {
+     "name": "Cores",
+     "desc": "Modo, cor de destaque",
+     "chev": true
+    },
+    {
+     "name": "Temas",
+     "desc": "Instalar, criar, gerenciar",
+     "chev": true
+    },
+    {
+     "name": "Tela de bloqueio",
+     "chev": true
+    },
+    {
+     "name": "Iniciar",
+     "chev": true
+    },
+    {
+     "name": "Barra de tarefas",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Personalização > Cores",
+   "nav": 3,
+   "rows": [
+    {
+     "name": "Escolha seu modo",
+     "desc": "Claro, Escuro ou Personalizado"
+    },
+    {
+     "name": "Efeitos de transparência",
+     "desc": "Janelas e superfícies"
+    },
+    {
+     "name": "Cor de destaque",
+     "desc": "Manual"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Personalização",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 3
+   }
+  },
+  {
+   "title": "Abra Cores",
+   "sub": "Na lista de Personalização",
+   "click": {
+    "row": 1
+   }
+  },
+  {
+   "title": "Abra Cor de destaque",
+   "sub": "E escolha uma cor da lista",
+   "click": {
+    "row": 2,
+    "goto": 2
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Cansou da mesma",
+  "l2": "cor do Windows?",
+  "sub": "Ferramenta grátis, nativa do Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
