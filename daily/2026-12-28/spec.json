@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-28-rolagem-mouse",
+ "hook": {
+  "title": "Rolagem lenta demais?",
+  "sub": "Ajuste a roda do mouse em 3 cliques."
+ },
+ "reassure": {
+  "title": "Não apaga nada.",
+  "sub": "Dá pra voltar ao normal depois."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Bluetooth e dispositivos",
+   "nav": 1,
+   "rows": [
+    {
+     "name": "Dispositivos",
+     "chev": true
+    },
+    {
+     "name": "Impressoras e scanners",
+     "chev": true
+    },
+    {
+     "name": "Celular",
+     "chev": true
+    },
+    {
+     "name": "Câmeras",
+     "chev": true
+    },
+    {
+     "name": "Mouse",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Bluetooth e dispositivos > Mouse",
+   "nav": 1,
+   "rows": [
+    {
+     "name": "Botão principal do mouse",
+     "desc": "Esquerdo"
+    },
+    {
+     "name": "Velocidade do ponteiro do mouse",
+     "desc": "10"
+    },
+    {
+     "name": "Girar a roda do mouse para rolar",
+     "desc": "Várias linhas por vez"
+    },
+    {
+     "name": "Linhas para rolar por vez",
+     "desc": "3"
+    }
+   ]
+  },
+  {
+   "title": "Bluetooth e dispositivos > Mouse",
+   "nav": 1,
+   "rows": [
+    {
+     "name": "Botão principal do mouse",
+     "desc": "Esquerdo"
+    },
+    {
+     "name": "Velocidade do ponteiro do mouse",
+     "desc": "10"
+    },
+    {
+     "name": "Girar a roda do mouse para rolar",
+     "desc": "Várias linhas por vez"
+    },
+    {
+     "name": "Linhas para rolar por vez",
+     "desc": "6"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Vá em Bluetooth",
+   "sub": "Em Bluetooth e dispositivos, à esquerda",
+   "click": {
+    "nav": 1
+   }
+  },
+  {
+   "title": "Abra o Mouse",
+   "sub": "Na lista de dispositivos",
+   "click": {
+    "row": 4
+   }
+  },
+  {
+   "title": "Aumente as linhas",
+   "sub": "Em Linhas para rolar por vez",
+   "click": {
+    "row": 3
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Rolagem lenta?",
+  "l2": "Ajuste em 3 cliques.",
+  "sub": "Ferramenta gratuita do Windows.",
+  "cta": "Veja como no próximo story"
+ },
+ "chip": "EXEMPLO · valores variam por PC"
+}
