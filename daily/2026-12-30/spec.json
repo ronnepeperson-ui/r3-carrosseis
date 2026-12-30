@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-tela-de-bloqueio",
+ "hook": {"title": "Cansou da tela de bloqueio?", "sub": "Troque a imagem em 3 cliques."},
+ "reassure": {"title": "Não apaga nada.", "sub": "É só o visual, dá pra voltar."},
+ "window": {"title": "Configurações", "nav": ["Sistema","Bluetooth e dispositivos","Rede e Internet","Personalização","Aplicativos","Contas","Hora e idioma","Acessibilidade"]},
+ "keys": {"keys": ["win","I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name":"Seu computador","desc":"Windows 11"},{"name":"Rede","desc":"Conectado"},{"name":"Atualização","desc":"Em dia"},{"name":"Personalização"}]},
+  {"title": "Personalização", "nav": 3, "rows": [{"name":"Plano de fundo","chev":true},{"name":"Cores","desc":"Modo, cor de destaque","chev":true},{"name":"Temas","desc":"Instalar, criar, gerenciar","chev":true},{"name":"Tela de bloqueio","chev":true},{"name":"Iniciar","chev":true},{"name":"Barra de tarefas","chev":true}]},
+  {"title": "Personalização > Tela de bloqueio", "nav": 3, "rows": [{"name":"Personalizar sua tela de bloqueio","desc":"Destaque do Windows","chev":true},{"name":"Status da tela de bloqueio","desc":"Escolha um aplicativo"}]},
+  {"title": "Personalização > Tela de bloqueio", "nav": 3, "rows": [{"name":"Personalizar sua tela de bloqueio","desc":"Imagem","chev":true},{"name":"Status da tela de bloqueio","desc":"Escolha um aplicativo"}]}
+ ],
+ "steps": [
+  {"title": "Clique em Personalização", "sub": "No menu da esquerda", "click": {"nav": 3}},
+  {"title": "Abra Tela de bloqueio", "sub": "Na lista de Personalização", "click": {"row": 3}},
+  {"title": "Escolha Imagem", "sub": "Em Personalizar sua tela de bloqueio", "click": {"row": 0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Tela de bloqueio", "l2": "com a sua cara.", "sub": "Ferramenta gratuita do Windows.", "cta": "Veja como no próximo story"}
+}
