@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-31-efeitos-de-transparencia",
+ "hook": {
+  "title": "PC antigo meio pesado?",
+  "sub": "Tire o efeito vidro em 3 cliques."
+ },
+ "reassure": {
+  "title": "Não apaga nada.",
+  "sub": "É só o visual, dá pra voltar."
+ },
+ "window": {
+  "title": "Configurações",
+  "nav": [
+   "Sistema",
+   "Bluetooth e dispositivos",
+   "Rede e Internet",
+   "Personalização",
+   "Aplicativos",
+   "Contas",
+   "Hora e idioma",
+   "Acessibilidade"
+  ]
+ },
+ "keys": {
+  "keys": [
+   "win",
+   "I"
+  ],
+  "title": "Abra as Configurações",
+  "sub": "Aperte Windows e a letra I"
+ },
+ "pages": [
+  {
+   "title": "Início",
+   "rows": [
+    {
+     "name": "Seu computador",
+     "desc": "Windows 11"
+    },
+    {
+     "name": "Rede",
+     "desc": "Conectado"
+    },
+    {
+     "name": "Atualização",
+     "desc": "Em dia"
+    },
+    {
+     "name": "Personalização"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade",
+   "nav": 7,
+   "rows": [
+    {
+     "name": "Tamanho do texto",
+     "chev": true
+    },
+    {
+     "name": "Efeitos visuais",
+     "chev": true
+    },
+    {
+     "name": "Ponteiro do mouse e toque",
+     "chev": true
+    },
+    {
+     "name": "Cursor de texto",
+     "chev": true
+    },
+    {
+     "name": "Lupa",
+     "chev": true
+    },
+    {
+     "name": "Filtros de cor",
+     "chev": true
+    },
+    {
+     "name": "Narrador",
+     "chev": true
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Clique para desligar a chave.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem"
+    },
+    {
+     "name": "Efeitos de transparência",
+     "desc": "Ativado"
+    },
+    {
+     "name": "Efeitos de animação"
+    }
+   ]
+  },
+  {
+   "title": "Acessibilidade > Efeitos visuais",
+   "nav": 7,
+   "subtitle": "Quer de volta? É só ligar a chave.",
+   "rows": [
+    {
+     "name": "Sempre mostrar barras de rolagem"
+    },
+    {
+     "name": "Efeitos de transparência",
+     "desc": "Desativado"
+    },
+    {
+     "name": "Efeitos de animação"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clique em Acessibilidade",
+   "sub": "No menu da esquerda",
+   "click": {
+    "nav": 7
+   }
+  },
+  {
+   "title": "Abra Efeitos visuais",
+   "sub": "Fica na lista da direita",
+   "click": {
+    "row": 1
+   }
+  },
+  {
+   "title": "Desligue a transparência",
+   "sub": "Menu e janelas ficam sólidos",
+   "click": {
+    "row": 1
+   }
+  }
+ ],
+ "cover": {
+  "eyebrow": "DICA RÁPIDA DE INFORMÁTICA",
+  "l1": "Vidro no Windows?",
+  "l2": "Dá pra desligar.",
+  "sub": "Ajuste gratuito, já vem no Windows.",
+  "cta": "Veja como no próximo story"
+ }
+}
