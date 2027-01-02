@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-02-rolagem-touchpad",
+ "hook": {"title": "Página rola ao contrário?", "sub": "No notebook, inverta em 3 cliques."},
+ "reassure": {"title": "Nada é apagado.", "sub": "Só muda o sentido da rolagem."},
+ "window": {"title": "Configurações", "nav": ["Sistema","Bluetooth e dispositivos","Rede e Internet","Personalização","Aplicativos","Contas","Hora e idioma","Acessibilidade"]},
+ "keys": {"keys": ["win","I"], "title": "Abra as Configurações", "sub": "Aperte Windows e a letra I"},
+ "pages": [
+  {"title": "Início", "rows": [{"name":"Seu computador","desc":"Windows 11"},{"name":"Rede","desc":"Conectado"},{"name":"Atualização","desc":"Em dia"},{"name":"Personalização"}]},
+  {"title": "Bluetooth e dispositivos", "nav": 1, "rows": [{"name":"Bluetooth","chev":true},{"name":"Mouse","chev":true},{"name":"Touchpad","chev":true},{"name":"Impressoras e scanners","chev":true}]},
+  {"title": "Touchpad", "nav": 1, "rows": [{"name":"Rolagem e zoom","chev":true}]},
+  {"title": "Rolagem e zoom", "nav": 1, "rows": [{"name":"Direção da rolagem","desc":"Escolha o sentido da rolagem","chev":true}]}
+ ],
+ "steps": [
+  {"title": "Abra o Touchpad", "sub": "Bluetooth e dispositivos > Touchpad", "click": [{"nav":1},{"row":2}]},
+  {"title": "Clique em Rolagem e zoom", "sub": "Ache a Direção da rolagem", "click": {"row":0}}
+ ],
+ "cover": {"eyebrow": "DICA RÁPIDA DE INFORMÁTICA", "l1": "Seu touchpad rola", "l2": "pro lado errado?", "sub": "Ajuste nativo do Windows, grátis.", "cta": "Veja como no próximo story"}
+}
